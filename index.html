@@ -1,11 +1,10 @@
-
 <!DOCTYPE html>
 <html>
 <head>
 
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Home | Viva Clayworks</title>
+    <title>Ho | Viva Clayworks</title>
 
 
     <!-- STYLES -->
@@ -27,45 +26,55 @@
 
 
 <!-- HEADER -->
+
 <header>
 
     <!-- NAVIGATION BAR -->
+
     <nav class="background-cream">
 
         <!-- CONTAINER -->
+
         <div class="container">
 
             <!-- ROW -->
+
             <div class="row row-align-center">
 
                 <!-- LOGO COLUMN -->
-                <div class="col col-lg-4">
-
+                <div class="col col-lg-4 col-sm-10">
                     <a class="logo" href="index.html">VIVA CLAYWORKS</a>
 
                 </div> <!-- CLOSE LOGO COLUMN -->
 
-
                 <!-- MENU COLUMN -->
-                <div class="col col-lg-6">
 
+                <div class="col col-lg-8 u-sm-none">
                     <ul class="nav-menu">
-                        <li><a>Classes</a></li>
+                        <li><a class="button" href="#">Book Now</a></li>
+                        <li><a href="#">Classes</a></li>
                         <li><a href="firing.html">Firing</a></li>
-                        <li><a>Shop</a></li>
-                        <li><a href="about.html">About</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a class="nav-current" href="about.html">About</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
 
+
                 </div> <!-- CLOSE MENU COLUMN -->
 
+                <!-- MOBILE MENU ICON COLUMN -->
+                <div class="col col-sm-2 mobile-menu-col">
 
-                <!-- BUTTON COLUMN -->
-                <div class="col col-lg-2 nav-button">
+                    <!-- HAMBURGER ICON -->
+                    <div class="hamburger">
+                        <svg width="32" height="18" viewBox="0 0 32 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="32" height="2" fill="#3A2F29"/>
+                            <rect y="8" width="32" height="2" fill="#3A2F29"/>
+                            <rect y="16" width="32" height="2" fill="#3A2F29"/>
+                        </svg>
+                    </div> <!-- CLOSE HAMBURGER ICON -->
 
-                    <a class="button">Book Now</a>
-
-                </div> <!-- CLOSE BUTTON COLUMN -->
+                </div> <!-- CLOSE MOBILE MENU ICON COLUMN -->
 
             </div> <!-- CLOSE ROW -->
 
@@ -74,7 +83,6 @@
     </nav> <!-- CLOSE NAVIGATION -->
 
 </header> <!-- CLOSE HEADER -->
-
 
 
 
@@ -90,19 +98,21 @@
         <div class="row row-justify-center">
 
             <!-- HERO CONTENT COLUMN -->
-            <div class="col col-lg-8">
+            <div class="col col-lg-8 col-sm-12">
 
                 <!-- HERO CIRCLE -->
                 <div class="hero-circle">
 
-                    <!-- HERO TITLE -->
-                    <h1>A studio for<br>curious people.</h1>
+    <!-- HERO TITLE -->
+    <h1>A studio<br>for curious<br>people.</h1>
 
-                    <!-- HERO SUBTITLE -->
-                    <h2>FIND YOUR COMMUNITY<br>AT VIVA CLAYWORKS</h2>
+    <!-- HERO SUBTITLE -->
+    <h2>
+        Pottery classes, open studio, firing,<br>and a welcoming, creative community.
+    </h2>
 
-                    <!-- HERO BUTTON -->
-                    <a class="button" >EXPLORE CLASSES</a>
+    <!-- HERO BUTTON -->
+    <a class="button" >EXPLORE CLASSES →</a>
 
                 </div> <!-- CLOSE HERO CIRCLE -->
 
@@ -117,6 +127,7 @@
 
 
 
+
 <!-- SECTION - INTRODUCTION + SERVICES -->
 
 <section class="home-intro background-cream">
@@ -124,34 +135,63 @@
     <!-- CONTAINER -->
     <div class="container">
 
-        <!-- INTRODUCTION ROW -->
-        <div class="row">
+            <!-- INTRODUCTION ROW -->
+        <div class="row row-align-center">
 
-            <!-- TEXT COLUMN -->
-            <div class="col col-lg-8">
+                <!-- TEXT COLUMN -->
+                <div class="col col-lg-6 home-intro-text col-sm-12">
 
-                <!-- TITLE -->
-                <h2>Classes, firing services,<br>
-                    a creative community
-                </h2>
+                    <!-- TITLE -->
+                    <h2>Pottery brings people together.</h2>
 
-                <!-- DESCRIPTION -->
-                <p>
-                    At Viva Clayworks we offer hands-on pottery classes,
-                    open studio, firing services, and a welcoming space
-                    to connect, create, and grow at your own pace.
-                </p>
+                    <!-- DESCRIPTION -->
+                    <p>
+                        Viva Clayworks is a welcoming studio in Edmonton
+                        for people of all skill levels. Try a class,
+                        drop in, or bring your own work to be fired.
+                        You'll find a supportive community and all
+                        the tools you need to get your hands dirty.
+                    </p>
 
-            </div> <!-- CLOSE TEXT COLUMN -->
+                    <!-- STORY LINK -->
+                    <a class="service-link" href="about.html">OUR STORY →</a>
 
-        </div> <!-- CLOSE INTRODUCTION ROW -->
+                </div> <!-- CLOSE TEXT COLUMN -->
 
+
+                <!-- IMAGE COLUMN -->
+                <div class="col col-lg-6 col-sm-12">
+
+                    <!-- ARCH IMAGE -->
+                    <img class="home-arch" src="images/home-together.webp" alt="Viva Clayworks pottery studio">
+
+                </div> <!-- CLOSE IMAGE COLUMN -->
+
+            </div> <!-- CLOSE INTRODUCTION ROW -->
+
+        </div> <!-- CLOSE CONTAINER -->
+
+    </section> <!-- CLOSE INTRODUCTION SECTION -->
+
+
+<!-- SECTION - WHAT WE OFFER -->
+
+<section class="home-services-section">
+
+    <!-- CONTAINER -->
+    <div class="container">
+
+        <!-- SECTION HEADING -->
+        <h2>What we offer</h2>
+
+        <!-- SERVICES ROW -->
+        <div class="row home-services">
 
         <!-- SERVICES ROW -->
         <div class="row home-services">
 
             <!-- CLASSES COLUMN -->
-            <div class="col col-lg-4">
+            <div class="col col-lg-4 col-sm-12">
 
                 <!-- CLASSES CARD -->
                 <div class="service-card service-left">
@@ -177,7 +217,7 @@
 
 
             <!-- FIRING COLUMN -->
-            <div class="col col-lg-4">
+            <div class="col col-lg-4 col-sm-12">
 
                 <!-- FIRING CARD -->
                 <div class="service-card service-center">
@@ -203,7 +243,7 @@
 
 
             <!-- SHOP COLUMN -->
-            <div class="col col-lg-4">
+            <div class="col col-lg-4 col-sm-12">
 
                 <!-- SHOP CARD -->
                 <div class="service-card service-right">
@@ -232,15 +272,72 @@
 
     </div> <!-- CLOSE CONTAINER -->
 
-</section> <!-- CLOSE INTRODUCTION + SERVICES SECTION -->
+</section> <!-- CLOSE WHAT WE OFFER SECTION -->
 
 
 
 
 
 
-<!-- FOOTER -->
-<footer class="background-cream">
+
+<!-- SECTION - PRICING -->
+
+<section class="home-pricing">
+
+    <!-- CONTAINER -->
+    <div class="container">
+
+        <!-- ROW -->
+        <div class="row row-align-center">
+
+            <!-- CLASSES PRICE COLUMN -->
+            <div class="col col-lg-3 pricing-divider col-sm-12">
+
+                <h3>6 - WEEK CLASSES</h3>
+                <p>$280</p>
+
+            </div> <!-- CLOSE CLASSES PRICE COLUMN -->
+
+
+            <!-- POTTERY NIGHT COLUMN -->
+            <div class="col col-lg-3 pricing-divider col-sm-12">
+
+                <h3>POTTERY NIGHT</h3>
+                <p>$75</p>
+
+            </div> <!-- CLOSE POTTERY NIGHT COLUMN -->
+
+
+            <!-- REGULAR CLAYS COLUMN -->
+            <div class="col col-lg-3 pricing-divider col-sm-12">
+
+                <h3>REGULAR CLAYS</h3>
+                <p>$45.95 / BAG</p>
+
+            </div> <!-- CLOSE REGULAR CLAYS COLUMN -->
+
+
+            <!-- TOOL KITS COLUMN -->
+            <div class="col col-lg-3 col-sm-12">
+
+                <h3>TOOL KITS</h3>
+                <p>$26.95</p>
+
+            </div> <!-- CLOSE TOOL KITS COLUMN -->
+
+        </div> <!-- CLOSE ROW -->
+
+    </div> <!-- CLOSE CONTAINER -->
+
+</section> <!-- CLOSE PRICING SECTION -->
+
+
+
+
+
+<!-- SECTION - WORKSHOPS -->
+
+<section class="home-workshops">
 
     <!-- CONTAINER -->
     <div class="container">
@@ -248,10 +345,56 @@
         <!-- ROW -->
         <div class="row">
 
+            <!-- WORKSHOPS TEXT COLUMN -->
+            <div class="col col-lg-6 col-sm-12">
+
+                <!-- LABEL -->
+                <p class="workshop-label">UPCOMING</p>
+
+                <!-- TITLE -->
+                <h2>Workshops</h2>
+
+                <!-- DESCRIPTION -->
+                <p>
+                    Try something new, dive deeper into a technique,
+                    or join a special guest workshop. Explore what's
+                    coming up at the studio.
+                </p>
+
+                <!-- WORKSHOPS BUTTON -->
+                <a class="button" href="#">VIEW WORKSHOPS</a>
+
+            </div> <!-- CLOSE WORKSHOPS TEXT COLUMN -->
+
+        </div> <!-- CLOSE ROW -->
+
+    </div> <!-- CLOSE CONTAINER -->
+
+</section> <!-- CLOSE WORKSHOPS SECTION -->
+
+
+
+
+
+
+<!-- FOOTER -->
+
+<footer class="background-cream">
+
+    <!-- CONTAINER -->
+
+    <div class="container">
+
+        <!-- ROW -->
+
+        <div class="row">
+
             <!-- LOGO + DESCRIPTION COLUMN -->
-            <div class="col col-lg-4 footer-brand">
+
+            <div class="col col-lg-4 footer-brand col-sm-12">
 
                 <!-- LOGO -->
+
                 <h3 class="logo">VIVA CLAYWORKS</h3>
 
                 <!-- DESCRIPTION -->
@@ -262,14 +405,15 @@
 
             </div> <!-- CLOSE LOGO + DESCRIPTION COLUMN -->
 
+            <!-- NAVIGATION COLUMN -->
 
-                <!-- NAVIGATION COLUMN -->
-    <div class="col col-lg-4">
+            <div class="col col-lg-4 col-sm-12">
 
-        <!-- FOOTER NAVIGATION -->
-            <div class="footer-navigation">
+                <!-- FOOTER NAVIGATION -->
 
-                    <!-- FOOTER MENU -->
+                <div class="footer-navigation">
+
+
                     <ul class="footer-menu">
                         <li><a href="#">Classes</a></li>
                         <li><a href="firing.html">Firing</a></li>
@@ -278,61 +422,57 @@
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
 
-            </div> <!-- CLOSE FOOTER NAVIGATION -->
 
-    </div> <!-- CLOSE NAVIGATION COLUMN -->
+                </div> <!-- CLOSE FOOTER NAVIGATION -->
 
+            </div> <!-- CLOSE NAVIGATION COLUMN -->
 
             <!-- CONTACT COLUMN -->
-            <div class="col col-lg-4 footer-contact-column">
+
+            <div class="col col-lg-4 footer-contact-column col-sm-12">
 
                 <!-- CONTACT INFORMATION -->
+
                 <div class="footer-contact">
 
                     <!-- LOCATION ROW -->
+
                     <div class="footer-contact-row">
-
                         <img class="footer-contact-icon" src="icons/footer-map.svg" alt="Location">
-
                         <p>10125 81 Avenue, Edmonton AB T6E 1W9</p>
 
                     </div> <!-- CLOSE LOCATION ROW -->
 
-
                     <!-- PHONE ROW -->
+
                     <div class="footer-contact-row">
-
                         <img class="footer-contact-icon" src="icons/footer-phone.svg" alt="Phone">
-
                         <p>780-413-0118</p>
 
                     </div> <!-- CLOSE PHONE ROW -->
 
-
                     <!-- EMAIL ROW -->
+
                     <div class="footer-contact-row">
-
                         <img class="footer-contact-icon" src="icons/footer-email.svg" alt="Email">
-
                         <p>hello@vivaclayworks.com</p>
 
                     </div> <!-- CLOSE EMAIL ROW -->
 
                 </div> <!-- CLOSE CONTACT INFORMATION -->
 
-
                 <!-- SOCIAL MEDIA -->
+
+
                 <div class="footer-social">
 
-                    <!-- INSTAGRAM -->
                     <a href="#">
                         <img class="footer-social-icon" src="icons/footer-instagram.svg" alt="Instagram">
                     </a>
-
-                    <!-- FACEBOOK -->
                     <a href="#">
                         <img class="footer-social-icon" src="icons/footer-facebook.svg" alt="Facebook">
                     </a>
+
 
                 </div> <!-- CLOSE SOCIAL MEDIA -->
 

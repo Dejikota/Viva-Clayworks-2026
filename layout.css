@@ -179,4 +179,30 @@ box-sizing: border-box;
     }
 
 
+    .col-sm-8 {
+        flex: 0 0 66.67%;
+        max-width: 66.67%;
+    }
+
+    .col-sm-9 {
+        flex: 0 0 75%;
+        max-width: 75%;
+    }
+
+    .col-sm-10 {
+        flex: 0 0 83.33%;
+        max-width: 83.33%;
+    }
+
+    .col-sm-11 {
+        flex: 0 0 91.67%;
+        max-width: 91.67%;
+    }
+
+    .col-sm-12 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+
 } /* CLOSE MOBILE MEDIA QUERY */
